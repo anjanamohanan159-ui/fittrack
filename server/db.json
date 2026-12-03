@@ -1,0 +1,851 @@
+{
+  "users": [
+    {
+      "name": "Joseph",
+      "email": "joseph@gmail.com",
+      "password": "joseph@123",
+      "id": 1
+    },
+    {
+      "name": "Arya",
+      "email": "arya@gmail.com",
+      "password": "arya@123",
+      "id": 2
+    },
+    {
+      "name": "Noah",
+      "email": "noah@gmail.com",
+      "password": "noah@123",
+      "id": 3
+    },
+    {
+      "name": "Neethu",
+      "email": "neethu@gmail.com",
+      "password": "neethu@123",
+      "id": 4
+    },
+    {
+      "name": "Sara",
+      "email": "sara@gmail.com",
+      "password": "sara@123",
+      "id": 5
+    },
+    {
+      "name": "Joy",
+      "email": "joy@gmail.com",
+      "password": "joy@123",
+      "id": 6
+    },
+    {
+      "name": "Anu",
+      "email": "anu@gmail.com",
+      "password": "anu@123",
+      "id": 7
+    },
+    {
+      "name": "Anagha",
+      "email": "anagha@gmail.com",
+      "password": "anagha@123",
+      "id": 8
+    }
+  ],
+  "workouts": [
+    {
+      "id": "1",
+      "name": "Morning Exercise",
+      "type": "Cardio",
+      "duration": "5 mins",
+      "level": "Beginner",
+      "image": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=700",
+      "exercises": [
+        {
+          "name": "Jumping Jacks",
+          "duration": 5,
+          "image": "https://tse2.mm.bing.net/th/id/OIP.gLRDQVdfUPtwoHONWRY7RAHaFb?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+          "description": "Stand straight, jump while spreading your legs and raising your arms. Return to the starting position."
+        },
+        {
+          "name": "High Knees",
+          "duration": 5,
+          "image": "https://tse2.mm.bing.net/th/id/OIP.xye4J8SzhQ3T12vzLd5Q-AHaFb?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+          "description": "Run in place while lifting your knees towards your chest alternately."
+        },
+        {
+          "name": "Single‑Leg Stance",
+          "duration": 5,
+          "image": "https://www.ptprogress.com/wp-content/uploads/2023/09/Single-Leg-Stance-Hold-1536x864.jpg",
+          "description": "Stand straight with your feet together and hands on your hips. Slowly lift one foot off the floor and balance on the other leg."
+        },
+        {
+          "name": "Jogging in Place",
+          "duration": 5,
+          "image": "https://cdn.pixabay.com/photo/2023/01/08/12/25/jogging-7705055_1280.jpg",
+          "description": "Jog gently in the same place while moving your arms naturally."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Full Body HIIT",
+      "type": "Cardio",
+      "duration": "25 mins",
+      "level": "Intermediate",
+      "image": "https://cdn.sanity.io/images/6j7hhv8t/production/fefa7886421f0869e7cb309f00e319658cb05610-1600x901.png?rect=0%2C1%2C1600%2C900&w=1920&h=1080&fit=crop&auto=format",
+      "exercises": [
+        {
+          "name": "Burpees",
+          "duration": 5,
+          "image": "https://tse3.mm.bing.net/th/id/OIP.dPSACR8Aux_oSTha3aevSQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+          "description": "Squat down, place your hands on the floor, move your feet back into a plank, return and stand up."
+        },
+        {
+          "name": "Mountain Climbers",
+          "duration": 5,
+          "image": "https://static.vecteezy.com/system/resources/previews/011/124/878/large_2x/mountain-climber-exercise-men-workout-fitness-aerobic-and-exercises-vector.jpg",
+          "description": "Start in a plank position and bring your knees towards your chest alternately."
+        },
+        {
+          "name": "Squat Jumps",
+          "duration": 5,
+          "image": "https://tse1.mm.bing.net/th/id/OIP.R23fIL8Y77FG6kRHE4IB3gHaFb?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+          "description": "Lower into a squat and jump upward. Land softly and repeat."
+        },
+        {
+          "name": "Plank",
+          "duration": 5,
+          "image": "https://cdn1.vectorstock.com/i/1000x1000/73/40/plank-exercise-workout-vector-24377340.jpg",
+          "description": "Keep your body straight and support yourself on your forearms and toes."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Morning Yoga",
+      "type": "Yoga",
+      "duration": "20 mins",
+      "level": "Beginner",
+      "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=700",
+      "exercises": [
+        {
+          "name": "Mountain Pose",
+          "duration": 5,
+          "image": "https://cdn.yogajournal.com/wp-content/uploads/2021/10/YJ_Mountain-Pose_Andrew-Clark_2400x1350.pnghttps://images.unsplash.com/photo-1506126613408-eca07ce68773?w=700",
+          "description": "Stand tall with your feet together, relax your shoulders and breathe slowly."
+        },
+        {
+          "name": "Cat Cow Pose",
+          "duration": 5,
+          "image": "https://i.pinimg.com/originals/95/82/c9/9582c99a3df9465fd6e92865f154fd82.jpg",
+          "description": "Get on your hands and knees. Arch your back gently, then round it while breathing."
+        },
+        {
+          "name": "Child's Pose",
+          "duration": 5,
+          "image": "https://tse1.mm.bing.net/th/id/OIP.J_7nKmlGcLEAwLhNAScpeQHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+          "description": "Kneel down, sit back on your heels and stretch your arms forward."
+        },
+        {
+          "name": "Cobra Pose",
+          "duration": 5,
+          "image": "https://cdn.yogajournal.com/wp-content/uploads/2007/08/Cobra-Pose_Andrew-Clark.gif",
+          "description": "Lie on your stomach and gently lift your chest using your hands."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Power Yoga",
+      "type": "Yoga",
+      "duration": "35 mins",
+      "level": "Intermediate",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.OmBkv7PppxKDUYQVaawapAHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "exercises": [
+        {
+          "name": "Warrior Pose",
+          "duration": 5,
+          "image": "https://cdn.creativefabrica.com/2022/07/22/1658501339/Yoga-Warrior-I-Pose.jpg",
+          "description": "Step one foot forward, bend the front knee and stretch your arms upward."
+        },
+        {
+          "name": "Downward Dog",
+          "duration": 5,
+          "image": "https://cdn.yogajournal.com/wp-content/uploads/2021/11/Downward-Facing-Dog-Pose_Andrew-Clark_2400x1350.jpeg",
+          "description": "Place your hands and feet on the floor and lift your hips to form an inverted V."
+        },
+        {
+          "name": "Chair Pose",
+          "duration": 5,
+          "image": "https://www.eatthis.com/wp-content/uploads/sites/4/2023/10/chair-pose.jpeg?resize=800",
+          "description": "Bend your knees as if sitting on a chair and raise your arms overhead."
+        },
+        {
+          "name": "Bridge Pose",
+          "duration": 5,
+          "image": "https://tse1.mm.bing.net/th/id/OIP.FzbJkqJMZNv1XrEhEID2vAHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+          "description": "Lie on your back, bend your knees and lift your hips gently."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Dance Fitness",
+      "type": "Dance",
+      "duration": "5 mins",
+      "level": "Beginner",
+      "image": "https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=700",
+      "exercises": [
+        {
+          "name": "Dance Warm Up",
+          "duration": 5,
+          "video": "https://res.cloudinary.com/ro8xd7px/video/upload/v1796281977/zumba2.mp4",
+          "description": "Start with simple side steps and gentle arm movements to warm up."
+        },
+        {
+          "name": "Freestyle Dance",
+          "duration": 5,
+          "video": "",
+          "description": "Move freely to the music using simple steps and full-body movements."
+        },
+        {
+          "name": "Side Step Dance",
+          "duration": 5,
+          "video": "",
+          "description": "Step from side to side while moving your arms with the rhythm."
+        },
+        {
+          "name": "Dance Cool Down",
+          "duration": 5,
+          "video": "",
+          "description": "Slow down your movements and finish with gentle stretches."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Zumba Workout",
+      "type": "Dance",
+      "duration": "40 mins",
+      "level": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=700",
+      "exercises": [
+        {
+          "name": "Salsa Steps",
+          "duration": 5,
+          "video": "https://res.cloudinary.com/ro8xd7px/video/upload/v1796281978/zumba1.mp4",
+          "description": "Move your feet forward and backward with simple salsa steps."
+        },
+        {
+          "name": "Merengue Moves",
+          "duration": 5,
+          "video": "",
+          "description": "March in place with rhythmic hip movements and alternating steps."
+        },
+        {
+          "name": "Reggaeton Dance",
+          "duration": 5,
+          "video": "",
+          "description": "Use energetic knee bends and rhythmic body movements."
+        },
+        {
+          "name": "Zumba Cardio",
+          "duration": 5,
+          "video": "",
+          "description": "Combine energetic steps and arm movements to increase your heart rate."
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Strength Training",
+      "type": "Strength",
+      "duration": "45 mins",
+      "level": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=700",
+      "exercises": [
+        {
+          "name": "Push Ups",
+          "duration": 5,
+          "image": "https://www.eatthis.com/wp-content/uploads/sites/4/2023/09/man-doing-push-ups.jpg?quality=82&strip=all",
+          "description": "Keep your body straight, lower your chest towards the floor and push back up."
+        },
+        {
+          "name": "Bodyweight Squats",
+          "duration": 5,
+          "image": "https://www.eatthis.com/wp-content/uploads/sites/4/2024/04/bodyweight-squats.jpeg?resize=272",
+          "description": "Stand with your feet shoulder-width apart, bend your knees and lower your hips."
+        },
+        {
+          "name": "Lunges",
+          "duration": 5,
+          "image": "https://malinmethod.com/wp-content/uploads/2018/12/how-to-do-lunges.jpg",
+          "description": "Step forward, bend both knees gently and return to the starting position."
+        },
+        {
+          "name": "Plank Hold",
+          "duration": 5,
+          "image": "https://tse4.mm.bing.net/th/id/OIP.6iB9nV0rGDiSCvh9OPIp5gHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+          "description": "Hold a straight-body position supported by your forearms and toes."
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Weight Training",
+      "type": "Strength",
+      "duration": "50 mins",
+      "level": "Advanced",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.qtVwNVh6AGJXv5SIO-6E0gHaEp?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "exercises": [
+        {
+          "name": "Dumbbell Bicep Curls",
+          "duration": 5,
+          "image": "https://www.eatthis.com/wp-content/uploads/sites/4/2023/07/man-dumbbell-bicep-curls.jpg?resize=640",
+          "description": "Hold dumbbells and curl them towards your shoulders while keeping your elbows close to your body."
+        },
+        {
+          "name": "Dumbbell Shoulder Press",
+          "duration": 5,
+          "image": "https://sporium.net/wp-content/uploads/2019/10/omuz-dumbell-press.jpg",
+          "description": "Hold dumbbells at shoulder height and press them overhead carefully."
+        },
+        {
+          "name": "Dumbbell Rows",
+          "duration": 5,
+          "image": "https://www.eatthis.com/wp-content/uploads/sites/4/2023/04/dumbbell-bent-over-row.jpg?resize=768",
+          "description": "Bend slightly forward and pull the dumbbells towards your waist."
+        },
+        {
+          "name": "Dumbbell Squats",
+          "duration": 5,
+          "image": "https://cdn.shopify.com/s/files/1/0939/5657/1425/files/Dumbbell_Box_Squat.webp?v=1772531172",
+          "description": "Hold dumbbells at your sides, lower into a squat and stand back up."
+        }
+      ]
+    }
+  ],
+  "schedules": [
+    {
+      "activityType": "completedWorkout",
+      "workoutId": 1,
+      "workoutName": "Morning Running",
+      "type": "Cardio",
+      "date": "2026-11-23",
+      "duration": "2 mins",
+      "elapsedSeconds": 150,
+      "exercisesCompleted": 5,
+      "totalExercises": 5,
+      "calories": 20,
+      "status": "Completed",
+      "id": 1
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": 2,
+      "workoutName": "Full Body HIIT",
+      "type": "Cardio",
+      "date": "2026-11-23",
+      "duration": "0 mins",
+      "elapsedSeconds": 3,
+      "exercisesCompleted": 0,
+      "totalExercises": 5,
+      "calories": 0,
+      "status": "Finished Early",
+      "id": 2
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": 4,
+      "workoutName": "Power Yoga",
+      "type": "Yoga",
+      "date": "2026-11-23",
+      "duration": "0 mins",
+      "elapsedSeconds": 2,
+      "exercisesCompleted": 0,
+      "totalExercises": 5,
+      "calories": 0,
+      "status": "Finished Early",
+      "id": 3
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Running",
+      "type": "Cardio",
+      "date": "2026-11-23",
+      "duration": "0 mins",
+      "elapsedSeconds": 14,
+      "exercisesCompleted": 0,
+      "totalExercises": 4,
+      "calories": 2,
+      "status": "Finished Early",
+      "id": 4
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Running",
+      "type": "Cardio",
+      "date": "2026-11-23",
+      "duration": "2 mins",
+      "elapsedSeconds": 120,
+      "exercisesCompleted": 4,
+      "totalExercises": 4,
+      "calories": 16,
+      "status": "Completed",
+      "id": 5
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Running",
+      "type": "Cardio",
+      "date": "2026-11-23",
+      "duration": "0 mins",
+      "elapsedSeconds": 5,
+      "exercisesCompleted": 0,
+      "totalExercises": 4,
+      "calories": 1,
+      "status": "Finished Early",
+      "id": 6
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "2",
+      "workoutName": "Full Body HIIT",
+      "type": "Cardio",
+      "date": "2026-11-23",
+      "duration": "0 mins",
+      "elapsedSeconds": 5,
+      "exercisesCompleted": 0,
+      "totalExercises": 4,
+      "calories": 1,
+      "status": "Finished Early",
+      "id": 7
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "3",
+      "workoutName": "Morning Yoga",
+      "type": "Yoga",
+      "date": "2026-11-23",
+      "duration": "0 mins",
+      "elapsedSeconds": 3,
+      "exercisesCompleted": 0,
+      "totalExercises": 4,
+      "calories": 0,
+      "status": "Finished Early",
+      "id": 8
+    },
+    {
+      "workoutId": "1",
+      "workoutName": "Morning Running",
+      "type": "Cardio",
+      "duration": "30 mins",
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 150,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T09:05:45.165Z",
+      "status": "Completed",
+      "id": 9
+    },
+    {
+      "workoutId": "1",
+      "workoutName": "Morning Running",
+      "type": "Cardio",
+      "duration": "30 mins",
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 150,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T12:52:52.652Z",
+      "status": "Completed",
+      "id": 10
+    },
+    {
+      "workoutId": "6",
+      "workoutName": "Zumba Workout",
+      "type": "Dance",
+      "duration": "40 mins",
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 200,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T12:53:23.330Z",
+      "status": "Completed",
+      "id": 11
+    },
+    {
+      "workoutId": "5",
+      "workoutName": "Dance Fitness",
+      "type": "Dance",
+      "duration": "30 mins",
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 150,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T14:29:14.136Z",
+      "status": "Completed",
+      "id": 12
+    },
+    {
+      "workoutId": "3",
+      "workoutName": "Morning Yoga",
+      "type": "Yoga",
+      "duration": "20 mins",
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 100,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T14:47:09.593Z",
+      "status": "Completed",
+      "id": 13
+    },
+    {
+      "workoutId": "2",
+      "workoutName": "Full Body HIIT",
+      "type": "Cardio",
+      "duration": "25 mins",
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 125,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T14:48:15.731Z",
+      "status": "Completed",
+      "id": 14
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Running",
+      "type": "Cardio",
+      "duration": "30 mins",
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 150,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T14:54:57.705Z",
+      "status": "Completed",
+      "userEmail": "arya@gmail.com",
+      "id": 15
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "2",
+      "workoutName": "Full Body HIIT",
+      "type": "Cardio",
+      "duration": "25 mins",
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 125,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T14:55:26.978Z",
+      "status": "Completed",
+      "userEmail": "arya@gmail.com",
+      "id": 16
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "3",
+      "workoutName": "Morning Yoga",
+      "type": "Yoga",
+      "duration": "20 mins",
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 100,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T14:56:09.708Z",
+      "status": "Completed",
+      "userEmail": "arya@gmail.com",
+      "id": 17
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "2",
+      "workoutName": "Full Body HIIT",
+      "type": "Cardio",
+      "duration": "25 mins",
+      "elapsedSeconds": 20,
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 125,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T15:10:33.545Z",
+      "status": "Completed",
+      "userEmail": "arya@gmail.com",
+      "id": 18
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "2",
+      "workoutName": "Full Body HIIT",
+      "type": "Cardio",
+      "duration": "25 mins",
+      "elapsedSeconds": 20,
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 125,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T15:19:00.134Z",
+      "status": "Completed",
+      "userEmail": "joseph@gmail.com",
+      "id": 19
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Running",
+      "type": "Cardio",
+      "duration": "30 mins",
+      "elapsedSeconds": 20,
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 150,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T15:24:33.964Z",
+      "status": "Completed",
+      "userEmail": "noah@gmail.com",
+      "id": 20
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Running",
+      "type": "Cardio",
+      "duration": "30 mins",
+      "elapsedSeconds": 20,
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 150,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T15:25:13.946Z",
+      "status": "Completed",
+      "userEmail": "noah@gmail.com",
+      "id": 21
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Exercise",
+      "type": "Cardio",
+      "duration": "5 mins",
+      "elapsedSeconds": 20,
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 25,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T15:52:22.421Z",
+      "status": "Completed",
+      "userEmail": "noah@gmail.com",
+      "id": 22
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "2",
+      "workoutName": "Full Body HIIT",
+      "type": "Cardio",
+      "duration": "25 mins",
+      "elapsedSeconds": 20,
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 125,
+      "date": "2026-11-23",
+      "completedAt": "2026-11-23T15:53:10.428Z",
+      "status": "Completed",
+      "userEmail": "noah@gmail.com",
+      "id": 23
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Exercise",
+      "type": "Cardio",
+      "duration": "5 mins",
+      "elapsedSeconds": 0,
+      "completedExercises": 0,
+      "totalExercises": 4,
+      "calories": 25,
+      "date": "2026-11-26",
+      "completedAt": "2026-11-26T13:06:12.142Z",
+      "status": "Completed",
+      "userEmail": "sara@gmail.com",
+      "id": 24
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "2",
+      "workoutName": "Full Body HIIT",
+      "type": "Cardio",
+      "duration": "25 mins",
+      "elapsedSeconds": 0,
+      "completedExercises": 0,
+      "totalExercises": 4,
+      "calories": 125,
+      "date": "2026-11-26",
+      "completedAt": "2026-11-26T13:06:25.337Z",
+      "status": "Completed",
+      "userEmail": "sara@gmail.com",
+      "id": 25
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Exercise",
+      "type": "Cardio",
+      "duration": "5 mins",
+      "elapsedSeconds": 1,
+      "completedExercises": 0,
+      "totalExercises": 4,
+      "calories": 25,
+      "date": "2026-11-26",
+      "completedAt": "2026-11-26T13:12:41.196Z",
+      "status": "Completed",
+      "userEmail": "sara@gmail.com",
+      "id": 26
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "4",
+      "workoutName": "Power Yoga",
+      "type": "Yoga",
+      "duration": "35 mins",
+      "elapsedSeconds": 0,
+      "completedExercises": 0,
+      "totalExercises": 4,
+      "calories": 175,
+      "date": "2026-11-26",
+      "completedAt": "2026-11-26T13:13:03.693Z",
+      "status": "Completed",
+      "userEmail": "sara@gmail.com",
+      "id": 27
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "3",
+      "workoutName": "Morning Yoga",
+      "type": "Yoga",
+      "duration": "20 mins",
+      "elapsedSeconds": 0,
+      "completedExercises": 0,
+      "totalExercises": 4,
+      "calories": 100,
+      "date": "2026-11-26",
+      "completedAt": "2026-11-26T13:13:17.827Z",
+      "status": "Completed",
+      "userEmail": "sara@gmail.com",
+      "id": 28
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "2",
+      "workoutName": "Full Body HIIT",
+      "type": "Cardio",
+      "duration": "25 mins",
+      "elapsedSeconds": 0,
+      "completedExercises": 0,
+      "totalExercises": 4,
+      "calories": 125,
+      "date": "2026-11-26",
+      "completedAt": "2026-11-26T13:52:51.735Z",
+      "status": "Completed",
+      "userEmail": "sara@gmail.com",
+      "id": 29
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Exercise",
+      "type": "Cardio",
+      "duration": "5 mins",
+      "elapsedSeconds": 15,
+      "completedExercises": 3,
+      "totalExercises": 4,
+      "calories": 25,
+      "date": "2026-11-27",
+      "completedAt": "2026-11-27T13:14:36.148Z",
+      "status": "Completed",
+      "userEmail": "sara@gmail.com",
+      "id": 30
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Exercise",
+      "type": "Cardio",
+      "duration": "5 mins",
+      "elapsedSeconds": 20,
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 25,
+      "date": "2026-11-27",
+      "completedAt": "2026-11-27T14:33:36.983Z",
+      "status": "Completed",
+      "userEmail": "sara@gmail.com",
+      "id": 31
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Exercise",
+      "type": "Cardio",
+      "duration": "5 mins",
+      "elapsedSeconds": 20,
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 25,
+      "date": "2026-11-27",
+      "completedAt": "2026-11-27T14:35:58.415Z",
+      "status": "Completed",
+      "userEmail": "anu@gmail.com",
+      "id": 32
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Exercise",
+      "type": "Cardio",
+      "duration": "5 mins",
+      "elapsedSeconds": 20,
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 25,
+      "date": "2026-11-28",
+      "completedAt": "2026-11-28T06:28:51.693Z",
+      "status": "Completed",
+      "userEmail": "sara@gmail.com",
+      "id": 33
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "3",
+      "workoutName": "Morning Yoga",
+      "type": "Yoga",
+      "duration": "20 mins",
+      "elapsedSeconds": 2,
+      "completedExercises": 0,
+      "totalExercises": 4,
+      "calories": 100,
+      "date": "2026-11-28",
+      "completedAt": "2026-11-28T06:30:21.737Z",
+      "status": "Completed",
+      "userEmail": "sara@gmail.com",
+      "id": 34
+    },
+    {
+      "activityType": "completedWorkout",
+      "workoutId": "1",
+      "workoutName": "Morning Exercise",
+      "type": "Cardio",
+      "duration": "5 mins",
+      "elapsedSeconds": 20,
+      "completedExercises": 4,
+      "totalExercises": 4,
+      "calories": 25,
+      "date": "2026-11-28",
+      "completedAt": "2026-11-28T07:46:13.807Z",
+      "status": "Completed",
+      "userEmail": "anagha@gmail.com",
+      "id": 35
+    }
+  ]
+}
