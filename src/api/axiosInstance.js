@@ -2,7 +2,7 @@ import axios from "axios";
 
 const instance = axios.create({
 baseURL: "https://fittrack-server-sscp.onrender.com",
-  timeout: 5000,
+  timeout: 6000,
 });
 
 // Common API error handling
